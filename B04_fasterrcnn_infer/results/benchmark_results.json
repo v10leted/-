@@ -1,0 +1,77 @@
+{
+  "benchmark": "预训练目标检测模型推理",
+  "model": "FasterRCNN_ResNet50_FPN_V2 (COCO pretrained)",
+  "parameters": 43712278,
+  "n_images": 10,
+  "score_threshold": 0.5,
+  "total_detections": 118,
+  "avg_confidence": 0.7927685423728814,
+  "avg_inference_ms_per_image": 1815.8544799998708,
+  "per_image": [
+    {
+      "image": "000000000139.jpg",
+      "detections": 24,
+      "avg_score": 0.8208947653571764,
+      "inference_ms": 1864.0916000003926
+    },
+    {
+      "image": "000000000285.jpg",
+      "detections": 1,
+      "avg_score": 0.9997102618217468,
+      "inference_ms": 1580.8523999985482
+    },
+    {
+      "image": "000000000632.jpg",
+      "detections": 38,
+      "avg_score": 0.6977625081413671,
+      "inference_ms": 1716.4455000001908
+    },
+    {
+      "image": "000000000724.jpg",
+      "detections": 6,
+      "avg_score": 0.8009034891923269,
+      "inference_ms": 1713.8472000006004
+    },
+    {
+      "image": "000000000785.jpg",
+      "detections": 2,
+      "avg_score": 0.9837417602539062,
+      "inference_ms": 1764.8105999996915
+    },
+    {
+      "image": "000000000872.jpg",
+      "detections": 4,
+      "avg_score": 0.865034744143486,
+      "inference_ms": 1526.9446000002063
+    },
+    {
+      "image": "000000013291.jpg",
+      "detections": 10,
+      "avg_score": 0.9448917269706726,
+      "inference_ms": 1878.974899998866
+    },
+    {
+      "image": "000000018575.jpg",
+      "detections": 13,
+      "avg_score": 0.8074188278271601,
+      "inference_ms": 1769.2466999997123
+    },
+    {
+      "image": "000000022479.jpg",
+      "detections": 3,
+      "avg_score": 0.9084726572036743,
+      "inference_ms": 1766.0486999993736
+    },
+    {
+      "image": "000000023781.jpg",
+      "detections": 17,
+      "avg_score": 0.7898065412745756,
+      "inference_ms": 2577.2826000011264
+    }
+  ],
+  "threshold_analysis": {
+    "0.3": 210,
+    "0.5": 118,
+    "0.7": 77
+  }
+}

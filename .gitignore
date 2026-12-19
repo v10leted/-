@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+results/*.pt
+results/*.pth
+*.pt
+*.pth
+runs/

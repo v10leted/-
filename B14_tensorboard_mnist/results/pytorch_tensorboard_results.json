@@ -1,0 +1,38 @@
+{
+  "model": "CNN",
+  "train_size": 60000,
+  "test_size": 10000,
+  "epochs": 10,
+  "batch_size": 64,
+  "lr": 0.001,
+  "test_accuracy": 100.0,
+  "parameters": 206922,
+  "ms_per_sample": 0.057623500000772765,
+  "tensorboard_log_dir": "D:\\CherryStudio\\work\\rgz\\pq\\V3-261012-B14\\runs\\mnist_tensorboard",
+  "tensorboard_events_files": 1,
+  "tensorboard_log_complete": true,
+  "loss_history": [
+    0.16774916063398124,
+    0.050681364985803765,
+    0.03410686704112838,
+    0.025288669666399557,
+    0.01946567170332031,
+    0.016471466539175406,
+    0.01337363267892894,
+    0.011139604806386826,
+    0.009347352616870194,
+    0.006981712273795468
+  ],
+  "acc_history": [
+    98.4,
+    99.2,
+    99.5,
+    99.7,
+    99.7,
+    99.7,
+    99.8,
+    99.9,
+    99.9,
+    100.0
+  ]
+}
