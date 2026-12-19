@@ -80,6 +80,10 @@ python student.py
 python local_train_basic.py --problem B01 --results-dir results --out model.pt
 ```
 
+## 开源报告
+
+`docs/人工智能基础_钱亦文_1120241849_开源报告.docx` —— 课程要求的开源报告（完成情况、实现说明、问题与总结）。
+
 ## 说明
 
 - 每题目录下的 `student.py` 是最终提交到平台的版本（已完成全部 TODO）。
