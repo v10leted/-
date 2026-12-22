@@ -12,9 +12,11 @@
 - `train_gan` 判别器损失：`loss_D_cls = (CE(D(real), real_label) + CE(D(fake), fake_label))/2`；Label Smoothing 把 `real_label *= 0.9`；Gradient Penalty 加 `10.0 * gp`；
 - 生成器损失：`loss_G = criterion(D(fake), real_label)`。
 
+- Gradient Penalty 一路正式权重为 150 epochs、`grad_penalty_weight=5.0` 单独重训（见 `b08_gp_retrain.py` 的等价脚本）。
+
 ## 结果
 
-本地：D 纯分类损失 std 0.030/0.024/0.137（Vanilla/LS/GP）；平台 20 epochs→40.04，50 epochs→**45.70** 分
+平台 20 epochs→40.04，50 epochs→45.70；Gradient Penalty 一路单独重训（150 epochs，gp 权重 10→5）后 → **48.46** 分
 
 ## 文件
 

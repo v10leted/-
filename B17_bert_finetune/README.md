@@ -1,7 +1,7 @@
 # B17 · 预训练 BERT 微调
 
 - 平台题目 ID：`V3-261012-B17`
-- **平台得分：89.55**
+- **平台得分：90.04**
 - 技术要点：bert-base-uncased + Dropout + 线性分类头（AG News 4 分类）
 
 ## 实现说明
@@ -13,7 +13,7 @@
 
 ## 结果
 
-平台 AG News 固定子集（1024）准确率 **89.55** 分；model.pt 438MB（GitHub 仓库不含权重）
+平台 AG News 固定子集（1024）准确率 **90.04** 分（4 epochs；原 2 epochs 为 89.55）；model.pt 438MB（GitHub 仓库不含权重）
 
 ## 文件
 

@@ -65,6 +65,7 @@ class LSTMTextGenerator(nn.Module):
         self.embedding = nn.Embedding(vocab_size, embed_size)
         self.lstm = nn.LSTM(input_size=embed_size, hidden_size=hidden_size, batch_first=True)
         self.fc = nn.Linear(hidden_size, vocab_size)
+        self.dropout = nn.Dropout(0.2)
 
     def forward(self, x):
         # TODO S2: 字符级 LSTM 前向
@@ -75,7 +76,9 @@ class LSTMTextGenerator(nn.Module):
         #   必须得到: 返回 [B,100,65] 的每个位置字符得分（不加 Softmax）
         #   边界: 只用到 lstm 的 output，不需要保存 hidden
         x = self.embedding(x)
+        x = self.dropout(x)
         output, _ = self.lstm(x)
+        output = self.dropout(output)
         return self.fc(output)
 
 BASE_DIR = Path(__file__).resolve().parent

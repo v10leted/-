@@ -17,10 +17,10 @@
 | B02 | 激活函数对比可视化 | **100.00** | 手写 Sigmoid/Tanh/ReLU/LeakyReLU + autograd 求梯度 |
 | B03 | LeNet 手写数字识别 | **96.30** | LeNet-5（2 卷积 + 2 池化 + 3 全连接） |
 | B04 | 预训练目标检测模型推理 | **100.00** | torchvision Faster R-CNN (COCO 预训练) 纯推理 + 置信度过滤 |
-| B05 | 基础 RNN 实现 | **91.95** | nn.RNN(1→64) + 线性分类头，梯度裁剪 |
-| B06 | LSTM 文本生成 | **51.58** | 字符级 LSTM 语言模型 + 温度采样 |
-| B07 | DCGAN 图像生成 | **52.19** | DCGAN（4 层转置卷积生成器 + 卷积判别器） |
-| B08 | GAN 训练稳定性对比 | **45.70** | Vanilla / Label Smoothing / WGAN-GP 三种策略对比 |
+| B05 | 基础 RNN 实现 | **94.65** | nn.RNN(1→64) + 线性分类头，梯度裁剪 |
+| B06 | LSTM 文本生成 | **56.66** | 字符级 LSTM 语言模型 + 温度采样 |
+| B07 | DCGAN 图像生成 | **52.72** | DCGAN（4 层转置卷积生成器 + 卷积判别器） |
+| B08 | GAN 训练稳定性对比 | **48.46** | Vanilla / Label Smoothing / WGAN-GP 三种策略对比 |
 | B09 | Q-Learning 走迷宫 | **100.00** | 表格型 Q-Learning（ε-greedy + Bellman） |
 | B10 | DQN CartPole | **100.00** | DQN（MLP 4→128→128→2 + 经验回放 + 目标网络） |
 | B11 | GCN 节点分类 | **86.56** | 两层图卷积网络（Cora） |
@@ -29,10 +29,10 @@
 | B14 | PyTorch 训练流程与 TensorBoard | **99.09** | CNN 训练 + SummaryWriter（标量 / 直方图 / 图片） |
 | B15 | 数据增强对比 | **96.30** | RandomAffine 增强流水线 vs 基线（控制变量） |
 | B16 | 经典 CNN 图像分类架构对比 | **96.12** | LeNet / AlexNetMini / VGGNetMini 三模型对比 |
-| B17 | 预训练 BERT 微调 | **89.55** | bert-base-uncased + Dropout + 线性分类头（AG News 4 分类） |
-| **合计** | **17 / 17 题** | **1496.54 / 1700** | 平均 88.03 |
+| B17 | 预训练 BERT 微调 | **90.04** | bert-base-uncased + Dropout + 线性分类头（AG News 4 分类） |
+| **合计** | **17 / 17 题** | **1508.10 / 1700** | 平均 88.71 |
 
-> 注：各题得分为平台精确分四舍五入保留两位，合计按原始精确分计算（1496.54）。
+> 注：各题得分为平台精确分四舍五入保留两位，合计按原始精确分计算（1508.10）。
 > 平台评分口径：本地训练/实现 + 上传代码（及导出权重）→ 平台隔离环境做纯推理/数值对照。
 > 权重文件 `model.pt` 未纳入仓库（B17 的 BERT 权重约 438 MB，超过 GitHub 单文件限制），
 > 各题 `README.md` 给出了本地复现训练的命令。
@@ -46,10 +46,10 @@
 ├── B02_activations/   # 激活函数对比可视化  100.00 分
 ├── B03_lenet_mnist/   # LeNet 手写数字识别  96.30 分
 ├── B04_fasterrcnn_infer/   # 预训练目标检测模型推理  100.00 分
-├── B05_rnn_sequence/   # 基础 RNN 实现  91.95 分
-├── B06_lstm_text/   # LSTM 文本生成  51.58 分
-├── B07_dcgan/   # DCGAN 图像生成  52.19 分
-├── B08_gan_stability/   # GAN 训练稳定性对比  45.70 分
+├── B05_rnn_sequence/   # 基础 RNN 实现  94.65 分
+├── B06_lstm_text/   # LSTM 文本生成  56.66 分
+├── B07_dcgan/   # DCGAN 图像生成  52.72 分
+├── B08_gan_stability/   # GAN 训练稳定性对比  48.46 分
 ├── B09_qlearning_maze/   # Q-Learning 走迷宫  100.00 分
 ├── B10_dqn_cartpole/   # DQN CartPole  100.00 分
 ├── B11_gcn_cora/   # GCN 节点分类  86.56 分
@@ -58,7 +58,7 @@
 ├── B14_tensorboard_mnist/   # PyTorch 训练流程与 TensorBoard  99.09 分
 ├── B15_data_augmentation/   # 数据增强对比  96.30 分
 ├── B16_cnn_compare/   # 经典 CNN 图像分类架构对比  96.12 分
-├── B17_bert_finetune/   # 预训练 BERT 微调  89.55 分
+├── B17_bert_finetune/   # 预训练 BERT 微调  90.04 分
 └── docs/               # 文档说明（报告单独随邮件提交）
 ```
 
